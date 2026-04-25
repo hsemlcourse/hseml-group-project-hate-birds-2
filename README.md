@@ -30,25 +30,23 @@
 ## Структура репозитория
 Опишите структуру проекта, сохранив при этом верхнеуровневые папки. Можно добавить новые при необходимости.
 ```
-hseml-group-projext-hate-birds-2/
+hseml-group-project-hate-birds-2/
 │
-├── .venv/
-│   ├── data/
-│   │   ├── raw/
-│   │   └── processed/
-│   │
-│   ├── models/
-│   │
-│   ├── src/
-│   │   ├── config.py
-│   │   ├── data.py
-│   │   ├── features.py
-│   │   ├── train.py
-│   │   ├── evaluate.py
-│   │   └── utils.py
-│   │
-│   └── main.py
+├── data/
+│   ├── raw/
+│   └── processed/
 │
+├── models/
+│
+├── src/
+│   ├── config.py
+│   ├── data.py
+│   ├── features.py
+│   ├── train.py
+│   ├── evaluate.py
+│   └── utils.py
+│
+├── main.py
 ├── requirements.txt
 ├── Dockerfile
 ├── .flake8
